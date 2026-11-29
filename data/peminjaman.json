@@ -24,8 +24,8 @@
     "id_peminjaman": "004",
     "id_buku": "IK006",
     "nama_peminjam": "Andini Salfina",
-    "tanggal_pinjam": "2026-10-14",
-    "tanggal_kembali": "2026-10-09"
+    "tanggal_pinjam": "2026-10-09",
+    "tanggal_kembali": "2026-10-14"
   },
   {
     "id_peminjaman": "005",
