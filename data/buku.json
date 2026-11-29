@@ -1,0 +1,98 @@
+[
+  {
+    "id_buku": "IK001",
+    "judul": "Algoritma dan Pemograman Umum",
+    "penulis": "Rinaldi Munir",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2018",
+    "stok": 0
+  },
+  {
+    "id_buku": "IK002",
+    "judul": "Basis Data dengan MySQL",
+    "penulis": "Abdul Kadir",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2019",
+    "stok": 2
+  },
+  {
+    "id_buku": "IK003",
+    "judul": "Pemograman Web Modern",
+    "penulis": "Budi Raharjo",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2020",
+    "stok": 5
+  },
+  {
+    "id_buku": "IK004",
+    "judul": "Sistem Operasi Komputer",
+    "penulis": "Andi Setiawan",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2021",
+    "stok": 8
+  },
+  {
+    "id_buku": "IK005",
+    "judul": "Jaringan Komputer Dasar",
+    "penulis": "Dede Sopandi",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2019",
+    "stok": 1
+  },
+  {
+    "id_buku": "IM001",
+    "judul": "Dasar dan Esensi Kalkulus",
+    "penulis": "James Stewart",
+    "kategori": "Ilmu Matematika",
+    "tahun_terbit": "2020",
+    "stok": 4
+  },
+  {
+    "id_buku": "IM002",
+    "judul": "Aplikasi Statistika dan Probabilitas",
+    "penulis": "Douglas C. Montgomery",
+    "kategori": "Ilmu Matematika",
+    "tahun_terbit": "2018",
+    "stok": 3
+  },
+  {
+    "id_buku": "IK006",
+    "judul": "Pengenalan Sistem Informasi",
+    "penulis": "R. Kelly Rainer, Jr.",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2020",
+    "stok": 6
+  },
+  {
+    "id_buku": "IK007",
+    "judul": "Pemrograman dalam C",
+    "penulis": "Stephen C. Douglas",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2010",
+    "stok": 6
+  },
+  {
+    "id_buku": "IK008",
+    "judul": "Pemograman dalam Java",
+    "penulis": "Robert Sedgewick",
+    "kategori": "Ilmu Komputer",
+    "tahun_terbit": "2019",
+    "stok": 0
+  },
+  {
+    "id_buku": "IM003",
+    "judul": "Analisis Topologi",
+    "penulis": "Anderson Norris",
+    "kategori": "Ilmu Matematika",
+    "tahun_terbit": "2018",
+    "stok": 3
+  },
+  {
+    "id_buku": "IM004",
+    "judul": "Kalkulus Multivariabel",
+    "penulis": "Sarah Anderson",
+    "kategori": "Ilmu Matematika",
+    "tahun_terbit": "2025",
+    "stok": 3
+  }
+]

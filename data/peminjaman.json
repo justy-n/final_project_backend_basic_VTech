@@ -1,0 +1,58 @@
+[
+  {
+    "id_peminjaman": "001",
+    "id_buku": "IK001",
+    "nama_peminjam": "Raina Salena",
+    "tanggal_pinjam": "2026-10-18",
+    "tanggal_kembali": null
+  },
+  {
+    "id_peminjaman": "002",
+    "id_buku": "IK003",
+    "nama_peminjam": "Maria Johanna",
+    "tanggal_pinjam": "2026-10-10",
+    "tanggal_kembali": "2026-10-13"
+  },
+  {
+    "id_peminjaman": "003",
+    "id_buku": "IK004",
+    "nama_peminjam": "Nazzahra Quesha",
+    "tanggal_pinjam": "2026-10-03",
+    "tanggal_kembali": "2026-10-07"
+  },
+  {
+    "id_peminjaman": "004",
+    "id_buku": "IK006",
+    "nama_peminjam": "Andini Salfina",
+    "tanggal_pinjam": "2026-10-14",
+    "tanggal_kembali": "2026-10-09"
+  },
+  {
+    "id_peminjaman": "005",
+    "id_buku": "IK008",
+    "nama_peminjam": "Nadira Veka",
+    "tanggal_pinjam": "2026-10-19",
+    "tanggal_kembali": null
+  },
+  {
+    "id_peminjaman": "006",
+    "id_buku": "IM003",
+    "nama_peminjam": "Justin Nathanael Irana",
+    "tanggal_pinjam": "2026-10-24",
+    "tanggal_kembali": "2026-10-24"
+  },
+  {
+    "id_peminjaman": "007",
+    "id_buku": "IM003",
+    "nama_peminjam": "Muhammad Nabil",
+    "tanggal_pinjam": "2026-10-24",
+    "tanggal_kembali": "2026-10-24"
+  },
+  {
+    "id_peminjaman": "008",
+    "id_buku": "IM004",
+    "nama_peminjam": "Justin Nathanael Irana",
+    "tanggal_pinjam": "2026-10-25",
+    "tanggal_kembali": "2026-10-25"
+  }
+]
