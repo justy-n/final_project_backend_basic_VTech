@@ -67,17 +67,18 @@ export const updatePeminjaman = async (req, res) => {
     const { id_peminjaman, id_buku, ...data } = req.body ?? {};
     const lama = await Peminjaman.findOne({ id_peminjaman: req.params.id_peminjaman });
     if (!lama) return res.status(404).json({ status: "error", message: "Peminjaman tidak ditemukan" });
-
-    if (data.tanggal_kembali && !lama.tanggal_kembali) {
-      await Buku.updateOne({ id_buku: lama.id_buku }, { $inc: { stok: 1 } });
-    }
-
+    
     const baru = await Peminjaman.findOneAndUpdate({ id_peminjaman: lama.id_peminjaman }, data, {
       new: true,
       runValidators: true,
     });
+    
+    if (data.tanggal_kembali && !lama.tanggal_kembali) {
+      await Buku.updateOne({ id_buku: lama.id_buku }, { $inc: { stok: 1 } });
+    }
+
     res.status(200).json({ status: "success", message: "Peminjaman berhasil diperbarui", data: baru });
-  } catch (error) {
+    } catch (error) {
     if (error.name === "ValidationError") {
       return res.status(400).json({ status: "error", message: error.message });
     }
